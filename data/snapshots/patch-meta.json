@@ -1,8 +1,8 @@
 {
-  "harvestedAt": 1796091960,
+  "harvestedAt": 1796160212,
   "data": {
     "source": "https://mlbb.io/en/hero-tier",
-    "updatedAt": "2026-12-01T01:04:07.000Z",
+    "updatedAt": "2026-12-02T03:03:56.000Z",
     "version": "2.1.95",
     "heroes": {
       "sun": {
@@ -11,7 +11,7 @@
           "jungle"
         ],
         "tier": "SS",
-        "score": 0.981302,
+        "score": 0.981242,
         "roles": [
           "Fighter"
         ],
@@ -25,7 +25,7 @@
           "gold"
         ],
         "tier": "SS",
-        "score": 0.918029,
+        "score": 0.91888,
         "roles": [
           "Marksman"
         ],
@@ -34,12 +34,26 @@
           "Damage"
         ]
       },
+      "belerick": {
+        "lanes": [
+          "roam"
+        ],
+        "tier": "SS",
+        "score": 0.861798,
+        "roles": [
+          "Tank"
+        ],
+        "specialties": [
+          "Crowd Control",
+          "Regen"
+        ]
+      },
       "carmilla": {
         "lanes": [
           "roam"
         ],
         "tier": "SS",
-        "score": 0.727221,
+        "score": 0.725631,
         "roles": [
           "Support",
           "Tank"
@@ -49,26 +63,12 @@
           "Damage"
         ]
       },
-      "belerick": {
-        "lanes": [
-          "roam"
-        ],
-        "tier": "SS",
-        "score": 0.862607,
-        "roles": [
-          "Tank"
-        ],
-        "specialties": [
-          "Crowd Control",
-          "Regen"
-        ]
-      },
       "marcel": {
         "lanes": [
           "roam"
         ],
         "tier": "S",
-        "score": 0.756719,
+        "score": 0.756852,
         "roles": [
           "Support"
         ],
@@ -82,7 +82,7 @@
           "exp"
         ],
         "tier": "S",
-        "score": 0.685654,
+        "score": 0.683899,
         "roles": [
           "Fighter",
           "Tank"
@@ -92,40 +92,12 @@
           "Damage"
         ]
       },
-      "valir": {
-        "lanes": [
-          "mid"
-        ],
-        "tier": "S",
-        "score": 0.951351,
-        "roles": [
-          "Mage"
-        ],
-        "specialties": [
-          "Damage",
-          "Guard"
-        ]
-      },
-      "floryn": {
-        "lanes": [
-          "roam"
-        ],
-        "tier": "S",
-        "score": 0.7543650000000001,
-        "roles": [
-          "Support"
-        ],
-        "specialties": [
-          "Poke",
-          "Guard"
-        ]
-      },
       "hanabi": {
         "lanes": [
           "gold"
         ],
         "tier": "S",
-        "score": 0.944705,
+        "score": 0.9456019999999999,
         "roles": [
           "Marksman"
         ],
@@ -134,17 +106,17 @@
           "Damage"
         ]
       },
-      "estes": {
+      "valir": {
         "lanes": [
-          "roam"
+          "mid"
         ],
         "tier": "S",
-        "score": 0.603085,
+        "score": 0.95268,
         "roles": [
-          "Support"
+          "Mage"
         ],
         "specialties": [
-          "Regen",
+          "Damage",
           "Guard"
         ]
       },
@@ -154,7 +126,7 @@
           "exp"
         ],
         "tier": "S",
-        "score": 0.706014,
+        "score": 0.708312,
         "roles": [
           "Tank"
         ],
@@ -163,12 +135,12 @@
           "Control"
         ]
       },
-      "rafaela": {
+      "estes": {
         "lanes": [
           "roam"
         ],
         "tier": "S",
-        "score": 0.777202,
+        "score": 0.60473,
         "roles": [
           "Support"
         ],
@@ -177,12 +149,40 @@
           "Guard"
         ]
       },
-      "minotaur": {
+      "floryn": {
         "lanes": [
           "roam"
         ],
         "tier": "S",
-        "score": 0.8730990000000001,
+        "score": 0.749815,
+        "roles": [
+          "Support"
+        ],
+        "specialties": [
+          "Poke",
+          "Guard"
+        ]
+      },
+      "silvanna": {
+        "lanes": [
+          "exp"
+        ],
+        "tier": "S",
+        "score": 0.787772,
+        "roles": [
+          "Fighter"
+        ],
+        "specialties": [
+          "Initiator",
+          "Magic Damage"
+        ]
+      },
+      "minotaur": {
+        "lanes": [
+          "roam"
+        ],
+        "tier": "A",
+        "score": 0.8711169999999999,
         "roles": [
           "Tank",
           "Support"
@@ -197,7 +197,7 @@
           "roam"
         ],
         "tier": "A",
-        "score": 0.8393189999999999,
+        "score": 0.834745,
         "roles": [
           "Assassin"
         ],
@@ -211,7 +211,7 @@
           "mid"
         ],
         "tier": "A",
-        "score": 0.7927690000000001,
+        "score": 0.792098,
         "roles": [
           "Mage"
         ],
@@ -220,40 +220,12 @@
           "Crowd Control"
         ]
       },
-      "silvanna": {
-        "lanes": [
-          "exp"
-        ],
-        "tier": "A",
-        "score": 0.785749,
-        "roles": [
-          "Fighter"
-        ],
-        "specialties": [
-          "Initiator",
-          "Magic Damage"
-        ]
-      },
-      "cyclops": {
-        "lanes": [
-          "mid"
-        ],
-        "tier": "A",
-        "score": 0.779404,
-        "roles": [
-          "Mage"
-        ],
-        "specialties": [
-          "Damage",
-          "Control"
-        ]
-      },
       "aldous": {
         "lanes": [
           "exp"
         ],
         "tier": "A",
-        "score": 0.778663,
+        "score": 0.7806409999999999,
         "roles": [
           "Fighter"
         ],
@@ -262,12 +234,40 @@
           "Support"
         ]
       },
+      "rafaela": {
+        "lanes": [
+          "roam"
+        ],
+        "tier": "A",
+        "score": 0.777707,
+        "roles": [
+          "Support"
+        ],
+        "specialties": [
+          "Regen",
+          "Guard"
+        ]
+      },
+      "cyclops": {
+        "lanes": [
+          "mid"
+        ],
+        "tier": "A",
+        "score": 0.776864,
+        "roles": [
+          "Mage"
+        ],
+        "specialties": [
+          "Damage",
+          "Control"
+        ]
+      },
       "xavier": {
         "lanes": [
           "mid"
         ],
         "tier": "A",
-        "score": 0.764532,
+        "score": 0.761925,
         "roles": [
           "Mage"
         ],
@@ -281,7 +281,7 @@
           "jungle"
         ],
         "tier": "A",
-        "score": 0.7523690000000001,
+        "score": 0.7529260000000001,
         "roles": [
           "Assassin"
         ],
@@ -295,7 +295,7 @@
           "exp"
         ],
         "tier": "A",
-        "score": 0.7434160000000001,
+        "score": 0.7450990000000001,
         "roles": [
           "Fighter"
         ],
@@ -309,7 +309,7 @@
           "exp"
         ],
         "tier": "A",
-        "score": 0.735438,
+        "score": 0.735657,
         "roles": [
           "Fighter"
         ],
@@ -323,12 +323,26 @@
           "mid"
         ],
         "tier": "A",
-        "score": 0.718157,
+        "score": 0.721749,
         "roles": [
           "Mage"
         ],
         "specialties": [
           "Poke",
+          "Burst"
+        ]
+      },
+      "ling": {
+        "lanes": [
+          "jungle"
+        ],
+        "tier": "A",
+        "score": 0.7135670000000001,
+        "roles": [
+          "Assassin"
+        ],
+        "specialties": [
+          "Chase",
           "Burst"
         ]
       },
@@ -338,7 +352,7 @@
           "exp"
         ],
         "tier": "A",
-        "score": 0.7134400000000001,
+        "score": 0.7131259999999999,
         "roles": [
           "Fighter"
         ],
@@ -347,26 +361,12 @@
           "Burst"
         ]
       },
-      "ling": {
-        "lanes": [
-          "jungle"
-        ],
-        "tier": "A",
-        "score": 0.7124729999999999,
-        "roles": [
-          "Assassin"
-        ],
-        "specialties": [
-          "Chase",
-          "Burst"
-        ]
-      },
       "eudora": {
         "lanes": [
           "mid"
         ],
         "tier": "A",
-        "score": 0.7040040000000001,
+        "score": 0.705715,
         "roles": [
           "Mage"
         ],
@@ -381,7 +381,7 @@
           "exp"
         ],
         "tier": "A",
-        "score": 0.695669,
+        "score": 0.6959690000000001,
         "roles": [
           "Fighter",
           "Tank"
@@ -396,7 +396,7 @@
           "exp"
         ],
         "tier": "A",
-        "score": 0.671889,
+        "score": 0.673688,
         "roles": [
           "Fighter"
         ],
@@ -411,7 +411,7 @@
           "exp"
         ],
         "tier": "A",
-        "score": 0.670001,
+        "score": 0.665033,
         "roles": [
           "Fighter"
         ],
@@ -425,7 +425,7 @@
           "mid"
         ],
         "tier": "A",
-        "score": 0.664933,
+        "score": 0.664485,
         "roles": [
           "Mage"
         ],
@@ -439,7 +439,7 @@
           "roam"
         ],
         "tier": "A",
-        "score": 0.6640560000000001,
+        "score": 0.6625650000000001,
         "roles": [
           "Tank"
         ],
@@ -448,12 +448,26 @@
           "Initiator"
         ]
       },
+      "zhask": {
+        "lanes": [
+          "mid"
+        ],
+        "tier": "A",
+        "score": 0.645135,
+        "roles": [
+          "Mage"
+        ],
+        "specialties": [
+          "Chase",
+          "Damage"
+        ]
+      },
       "suyou": {
         "lanes": [
           "jungle"
         ],
         "tier": "A",
-        "score": 0.6462870000000001,
+        "score": 0.6419320000000001,
         "roles": [
           "Assassin",
           "Fighter"
@@ -463,26 +477,12 @@
           "Burst"
         ]
       },
-      "zhask": {
-        "lanes": [
-          "mid"
-        ],
-        "tier": "A",
-        "score": 0.6441169999999999,
-        "roles": [
-          "Mage"
-        ],
-        "specialties": [
-          "Chase",
-          "Damage"
-        ]
-      },
       "bruno": {
         "lanes": [
           "gold"
         ],
         "tier": "A",
-        "score": 0.6400710000000001,
+        "score": 0.641106,
         "roles": [
           "Marksman"
         ],
@@ -496,7 +496,7 @@
           "mid"
         ],
         "tier": "A",
-        "score": 0.639864,
+        "score": 0.6382749999999999,
         "roles": [
           "Mage"
         ],
@@ -510,7 +510,7 @@
           "mid"
         ],
         "tier": "A",
-        "score": 0.622795,
+        "score": 0.624414,
         "roles": [
           "Mage",
           "Assassin"
@@ -525,7 +525,7 @@
           "gold"
         ],
         "tier": "A",
-        "score": 0.618875,
+        "score": 0.6192949999999999,
         "roles": [
           "Marksman"
         ],
@@ -539,7 +539,7 @@
           "roam"
         ],
         "tier": "A",
-        "score": 0.6105689999999999,
+        "score": 0.610889,
         "roles": [
           "Tank"
         ],
@@ -548,28 +548,13 @@
           "Crowd Control"
         ]
       },
-      "lukas": {
-        "lanes": [
-          "exp",
-          "jungle"
-        ],
-        "tier": "A",
-        "score": 0.604711,
-        "roles": [
-          "Fighter"
-        ],
-        "specialties": [
-          "Regen",
-          "Damage"
-        ]
-      },
       "dyrroth": {
         "lanes": [
           "exp",
           "jungle"
         ],
         "tier": "A",
-        "score": 0.603426,
+        "score": 0.603037,
         "roles": [
           "Fighter"
         ],
@@ -583,7 +568,7 @@
           "jungle"
         ],
         "tier": "A",
-        "score": 0.6003930000000001,
+        "score": 0.602679,
         "roles": [
           "Assassin"
         ],
@@ -592,12 +577,41 @@
           "Magic Damage"
         ]
       },
+      "lukas": {
+        "lanes": [
+          "exp",
+          "jungle"
+        ],
+        "tier": "A",
+        "score": 0.596383,
+        "roles": [
+          "Fighter"
+        ],
+        "specialties": [
+          "Regen",
+          "Damage"
+        ]
+      },
+      "miya": {
+        "lanes": [
+          "gold"
+        ],
+        "tier": "A",
+        "score": 0.59587,
+        "roles": [
+          "Marksman"
+        ],
+        "specialties": [
+          "Finisher",
+          "Damage"
+        ]
+      },
       "barats": {
         "lanes": [
           "exp"
         ],
         "tier": "A",
-        "score": 0.5961409999999999,
+        "score": 0.594836,
         "roles": [
           "Tank",
           "Fighter"
@@ -607,18 +621,18 @@
           "Crowd Control"
         ]
       },
-      "miya": {
+      "hirara": {
         "lanes": [
-          "gold"
+          "jungle"
         ],
         "tier": "A",
-        "score": 0.595152,
+        "score": 0.594379,
         "roles": [
-          "Marksman"
+          "Assassin"
         ],
         "specialties": [
-          "Finisher",
-          "Damage"
+          "Chase",
+          "Finisher"
         ]
       },
       "benedetta": {
@@ -626,7 +640,7 @@
           "exp"
         ],
         "tier": "A",
-        "score": 0.592764,
+        "score": 0.5932350000000001,
         "roles": [
           "Assassin",
           "Fighter"
@@ -636,30 +650,31 @@
           "Burst"
         ]
       },
-      "hirara": {
-        "lanes": [
-          "jungle"
-        ],
-        "tier": "A",
-        "score": 0.591032,
-        "roles": [
-          "Assassin"
-        ],
-        "specialties": [
-          "Chase",
-          "Finisher"
-        ]
-      },
       "paquito": {
         "lanes": [
           "exp",
           "jungle"
         ],
         "tier": "A",
-        "score": 0.5899260000000001,
+        "score": 0.587941,
         "roles": [
           "Fighter",
           "Assassin"
+        ],
+        "specialties": [
+          "Chase",
+          "Damage"
+        ]
+      },
+      "freya": {
+        "lanes": [
+          "exp",
+          "jungle"
+        ],
+        "tier": "A",
+        "score": 0.577851,
+        "roles": [
+          "Fighter"
         ],
         "specialties": [
           "Chase",
@@ -672,7 +687,7 @@
           "exp"
         ],
         "tier": "A",
-        "score": 0.5803630000000001,
+        "score": 0.57657,
         "roles": [
           "Assassin",
           "Fighter"
@@ -682,42 +697,13 @@
           "Magic Damage"
         ]
       },
-      "freya": {
-        "lanes": [
-          "exp",
-          "jungle"
-        ],
-        "tier": "A",
-        "score": 0.576414,
-        "roles": [
-          "Fighter"
-        ],
-        "specialties": [
-          "Chase",
-          "Damage"
-        ]
-      },
-      "ixia": {
-        "lanes": [
-          "gold"
-        ],
-        "tier": "A",
-        "score": 0.5738,
-        "roles": [
-          "Marksman"
-        ],
-        "specialties": [
-          "Finisher",
-          "Damage"
-        ]
-      },
       "bane": {
         "lanes": [
           "jungle",
           "exp"
         ],
-        "tier": "B",
-        "score": 0.563413,
+        "tier": "A",
+        "score": 0.571748,
         "roles": [
           "Fighter",
           "Mage"
@@ -727,12 +713,26 @@
           "Burst"
         ]
       },
+      "ixia": {
+        "lanes": [
+          "gold"
+        ],
+        "tier": "A",
+        "score": 0.571144,
+        "roles": [
+          "Marksman"
+        ],
+        "specialties": [
+          "Finisher",
+          "Damage"
+        ]
+      },
       "johnson": {
         "lanes": [
           "roam"
         ],
-        "tier": "B",
-        "score": 0.5601970000000001,
+        "tier": "A",
+        "score": 0.566615,
         "roles": [
           "Tank",
           "Support"
@@ -742,27 +742,13 @@
           "Crowd Control"
         ]
       },
-      "xborg": {
-        "lanes": [
-          "exp"
-        ],
-        "tier": "B",
-        "score": 0.553296,
-        "roles": [
-          "Fighter"
-        ],
-        "specialties": [
-          "Regen",
-          "Burst"
-        ]
-      },
       "natalia": {
         "lanes": [
           "jungle",
           "roam"
         ],
         "tier": "B",
-        "score": 0.552528,
+        "score": 0.552939,
         "roles": [
           "Assassin"
         ],
@@ -771,13 +757,57 @@
           "Finisher"
         ]
       },
+      "xborg": {
+        "lanes": [
+          "exp"
+        ],
+        "tier": "B",
+        "score": 0.552254,
+        "roles": [
+          "Fighter"
+        ],
+        "specialties": [
+          "Regen",
+          "Burst"
+        ]
+      },
+      "lolita": {
+        "lanes": [
+          "roam"
+        ],
+        "tier": "B",
+        "score": 0.546269,
+        "roles": [
+          "Support",
+          "Tank"
+        ],
+        "specialties": [
+          "Guard",
+          "Crowd Control"
+        ]
+      },
+      "edith": {
+        "lanes": [
+          "exp"
+        ],
+        "tier": "B",
+        "score": 0.5451269999999999,
+        "roles": [
+          "Tank",
+          "Marksman"
+        ],
+        "specialties": [
+          "Control",
+          "Burst"
+        ]
+      },
       "alice": {
         "lanes": [
           "exp",
           "jungle"
         ],
         "tier": "B",
-        "score": 0.5517340000000001,
+        "score": 0.542548,
         "roles": [
           "Tank",
           "Mage"
@@ -792,7 +822,7 @@
           "gold"
         ],
         "tier": "B",
-        "score": 0.547404,
+        "score": 0.5402039999999999,
         "roles": [
           "Marksman"
         ],
@@ -801,56 +831,12 @@
           "Chase"
         ]
       },
-      "edith": {
-        "lanes": [
-          "exp"
-        ],
-        "tier": "B",
-        "score": 0.546404,
-        "roles": [
-          "Tank",
-          "Marksman"
-        ],
-        "specialties": [
-          "Control",
-          "Burst"
-        ]
-      },
-      "lolita": {
-        "lanes": [
-          "roam"
-        ],
-        "tier": "B",
-        "score": 0.543599,
-        "roles": [
-          "Support",
-          "Tank"
-        ],
-        "specialties": [
-          "Guard",
-          "Crowd Control"
-        ]
-      },
-      "aamon": {
-        "lanes": [
-          "jungle"
-        ],
-        "tier": "B",
-        "score": 0.5418569999999999,
-        "roles": [
-          "Assassin"
-        ],
-        "specialties": [
-          "Chase",
-          "Magic Damage"
-        ]
-      },
       "vexana": {
         "lanes": [
           "mid"
         ],
         "tier": "B",
-        "score": 0.540158,
+        "score": 0.539931,
         "roles": [
           "Mage"
         ],
@@ -859,18 +845,18 @@
           "Control"
         ]
       },
-      "cecilion": {
+      "aamon": {
         "lanes": [
-          "mid"
+          "jungle"
         ],
         "tier": "B",
-        "score": 0.535671,
+        "score": 0.539073,
         "roles": [
-          "Mage"
+          "Assassin"
         ],
         "specialties": [
-          "Poke",
-          "Burst"
+          "Chase",
+          "Magic Damage"
         ]
       },
       "vale": {
@@ -878,7 +864,7 @@
           "mid"
         ],
         "tier": "B",
-        "score": 0.533868,
+        "score": 0.5338780000000001,
         "roles": [
           "Mage"
         ],
@@ -887,12 +873,26 @@
           "Crowd Control"
         ]
       },
+      "cecilion": {
+        "lanes": [
+          "mid"
+        ],
+        "tier": "B",
+        "score": 0.53189,
+        "roles": [
+          "Mage"
+        ],
+        "specialties": [
+          "Poke",
+          "Burst"
+        ]
+      },
       "selena": {
         "lanes": [
           "mid"
         ],
         "tier": "B",
-        "score": 0.526306,
+        "score": 0.530061,
         "roles": [
           "Assassin",
           "Mage"
@@ -907,7 +907,7 @@
           "roam"
         ],
         "tier": "B",
-        "score": 0.51959,
+        "score": 0.519304,
         "roles": [
           "Support"
         ],
@@ -916,12 +916,55 @@
           "Poke"
         ]
       },
+      "gusion": {
+        "lanes": [
+          "jungle",
+          "mid"
+        ],
+        "tier": "B",
+        "score": 0.517636,
+        "roles": [
+          "Assassin"
+        ],
+        "specialties": [
+          "Burst",
+          "Magic Damage"
+        ]
+      },
+      "layla": {
+        "lanes": [
+          "gold"
+        ],
+        "tier": "B",
+        "score": 0.517397,
+        "roles": [
+          "Marksman"
+        ],
+        "specialties": [
+          "Finisher",
+          "Damage"
+        ]
+      },
+      "brody": {
+        "lanes": [
+          "gold"
+        ],
+        "tier": "B",
+        "score": 0.5157569999999999,
+        "roles": [
+          "Marksman"
+        ],
+        "specialties": [
+          "Burst",
+          "Finisher"
+        ]
+      },
       "terizla": {
         "lanes": [
           "exp"
         ],
         "tier": "B",
-        "score": 0.51663,
+        "score": 0.51575,
         "roles": [
           "Fighter",
           "Tank"
@@ -931,84 +974,12 @@
           "Crowd Control"
         ]
       },
-      "layla": {
-        "lanes": [
-          "gold"
-        ],
-        "tier": "B",
-        "score": 0.5164930000000001,
-        "roles": [
-          "Marksman"
-        ],
-        "specialties": [
-          "Finisher",
-          "Damage"
-        ]
-      },
-      "gusion": {
-        "lanes": [
-          "jungle",
-          "mid"
-        ],
-        "tier": "B",
-        "score": 0.514721,
-        "roles": [
-          "Assassin"
-        ],
-        "specialties": [
-          "Burst",
-          "Magic Damage"
-        ]
-      },
-      "brody": {
-        "lanes": [
-          "gold"
-        ],
-        "tier": "B",
-        "score": 0.509139,
-        "roles": [
-          "Marksman"
-        ],
-        "specialties": [
-          "Burst",
-          "Finisher"
-        ]
-      },
-      "angela": {
-        "lanes": [
-          "roam"
-        ],
-        "tier": "B",
-        "score": 0.503694,
-        "roles": [
-          "Support"
-        ],
-        "specialties": [
-          "Guard",
-          "Support"
-        ]
-      },
-      "thamuz": {
-        "lanes": [
-          "exp",
-          "jungle"
-        ],
-        "tier": "B",
-        "score": 0.502333,
-        "roles": [
-          "Fighter"
-        ],
-        "specialties": [
-          "Chase",
-          "Damage"
-        ]
-      },
       "fredrinn": {
         "lanes": [
           "jungle"
         ],
         "tier": "B",
-        "score": 0.5021329999999999,
+        "score": 0.5068860000000001,
         "roles": [
           "Fighter",
           "Tank"
@@ -1018,13 +989,42 @@
           "Chase"
         ]
       },
+      "thamuz": {
+        "lanes": [
+          "exp",
+          "jungle"
+        ],
+        "tier": "B",
+        "score": 0.501267,
+        "roles": [
+          "Fighter"
+        ],
+        "specialties": [
+          "Chase",
+          "Damage"
+        ]
+      },
+      "angela": {
+        "lanes": [
+          "roam"
+        ],
+        "tier": "B",
+        "score": 0.500896,
+        "roles": [
+          "Support"
+        ],
+        "specialties": [
+          "Guard",
+          "Support"
+        ]
+      },
       "yin": {
         "lanes": [
           "jungle",
           "exp"
         ],
         "tier": "B",
-        "score": 0.49329,
+        "score": 0.495863,
         "roles": [
           "Fighter",
           "Assassin"
@@ -1039,7 +1039,7 @@
           "mid"
         ],
         "tier": "B",
-        "score": 0.484188,
+        "score": 0.485742,
         "roles": [
           "Mage"
         ],
@@ -1053,7 +1053,7 @@
           "gold"
         ],
         "tier": "B",
-        "score": 0.482043,
+        "score": 0.48332200000000003,
         "roles": [
           "Marksman"
         ],
@@ -1067,7 +1067,7 @@
           "roam"
         ],
         "tier": "B",
-        "score": 0.479562,
+        "score": 0.478312,
         "roles": [
           "Tank"
         ],
@@ -1081,7 +1081,7 @@
           "gold"
         ],
         "tier": "B",
-        "score": 0.479527,
+        "score": 0.477798,
         "roles": [
           "Marksman"
         ],
@@ -1090,26 +1090,12 @@
           "Magic Damage"
         ]
       },
-      "odette": {
-        "lanes": [
-          "mid"
-        ],
-        "tier": "B",
-        "score": 0.475697,
-        "roles": [
-          "Mage"
-        ],
-        "specialties": [
-          "Burst",
-          "Poke"
-        ]
-      },
       "hanzo": {
         "lanes": [
           "jungle"
         ],
         "tier": "B",
-        "score": 0.472454,
+        "score": 0.474658,
         "roles": [
           "Assassin"
         ],
@@ -1118,13 +1104,27 @@
           "Burst"
         ]
       },
+      "odette": {
+        "lanes": [
+          "mid"
+        ],
+        "tier": "B",
+        "score": 0.473995,
+        "roles": [
+          "Mage"
+        ],
+        "specialties": [
+          "Burst",
+          "Poke"
+        ]
+      },
       "alpha": {
         "lanes": [
           "jungle",
           "exp"
         ],
-        "tier": "B",
-        "score": 0.461081,
+        "tier": "C",
+        "score": 0.459642,
         "roles": [
           "Fighter"
         ],
@@ -1133,27 +1133,13 @@
           "Damage"
         ]
       },
-      "clint": {
-        "lanes": [
-          "gold"
-        ],
-        "tier": "B",
-        "score": 0.454223,
-        "roles": [
-          "Marksman"
-        ],
-        "specialties": [
-          "Finisher",
-          "Burst"
-        ]
-      },
       "khaleed": {
         "lanes": [
           "roam",
           "exp"
         ],
-        "tier": "B",
-        "score": 0.449672,
+        "tier": "C",
+        "score": 0.45275400000000005,
         "roles": [
           "Fighter"
         ],
@@ -1162,13 +1148,27 @@
           "Regen"
         ]
       },
+      "clint": {
+        "lanes": [
+          "gold"
+        ],
+        "tier": "C",
+        "score": 0.44950799999999996,
+        "roles": [
+          "Marksman"
+        ],
+        "specialties": [
+          "Finisher",
+          "Burst"
+        ]
+      },
       "popolandkupa": {
         "lanes": [
           "jungle",
           "gold"
         ],
-        "tier": "B",
-        "score": 0.44541000000000003,
+        "tier": "C",
+        "score": 0.446521,
         "roles": [
           "Marksman"
         ],
@@ -1181,8 +1181,8 @@
         "lanes": [
           "exp"
         ],
-        "tier": "B",
-        "score": 0.44515,
+        "tier": "C",
+        "score": 0.445721,
         "roles": [
           "Tank",
           "Mage"
@@ -1196,8 +1196,8 @@
         "lanes": [
           "exp"
         ],
-        "tier": "B",
-        "score": 0.443047,
+        "tier": "C",
+        "score": 0.44010000000000005,
         "roles": [
           "Fighter",
           "Assassin"
@@ -1211,8 +1211,8 @@
         "lanes": [
           "exp"
         ],
-        "tier": "B",
-        "score": 0.438747,
+        "tier": "C",
+        "score": 0.43224,
         "roles": [
           "Fighter"
         ],
@@ -1226,7 +1226,7 @@
           "roam"
         ],
         "tier": "C",
-        "score": 0.42147,
+        "score": 0.421606,
         "roles": [
           "Support",
           "Fighter"
@@ -1241,7 +1241,7 @@
           "mid"
         ],
         "tier": "C",
-        "score": 0.420203,
+        "score": 0.42015199999999997,
         "roles": [
           "Mage"
         ],
@@ -1255,7 +1255,21 @@
           "gold"
         ],
         "tier": "C",
-        "score": 0.417195,
+        "score": 0.41949000000000003,
+        "roles": [
+          "Marksman"
+        ],
+        "specialties": [
+          "Finisher",
+          "Damage"
+        ]
+      },
+      "karrie": {
+        "lanes": [
+          "gold"
+        ],
+        "tier": "C",
+        "score": 0.416799,
         "roles": [
           "Marksman"
         ],
@@ -1269,7 +1283,7 @@
           "jungle"
         ],
         "tier": "C",
-        "score": 0.41188400000000003,
+        "score": 0.41264,
         "roles": [
           "Assassin",
           "Marksman"
@@ -1279,26 +1293,12 @@
           "Chase"
         ]
       },
-      "karrie": {
-        "lanes": [
-          "gold"
-        ],
-        "tier": "C",
-        "score": 0.41149,
-        "roles": [
-          "Marksman"
-        ],
-        "specialties": [
-          "Finisher",
-          "Damage"
-        ]
-      },
       "alucard": {
         "lanes": [
           "jungle"
         ],
         "tier": "C",
-        "score": 0.40035899999999996,
+        "score": 0.40227999999999997,
         "roles": [
           "Fighter",
           "Assassin"
@@ -1313,7 +1313,7 @@
           "gold"
         ],
         "tier": "C",
-        "score": 0.399442,
+        "score": 0.400983,
         "roles": [
           "Marksman",
           "Assassin"
@@ -1328,7 +1328,7 @@
           "mid"
         ],
         "tier": "C",
-        "score": 0.39690800000000004,
+        "score": 0.39414699999999997,
         "roles": [
           "Mage"
         ],
@@ -1337,25 +1337,12 @@
           "Damage"
         ]
       },
-      "tigreal": {
-        "lanes": [
-          "roam"
-        ],
-        "tier": "C",
-        "score": 0.38928199999999996,
-        "roles": [
-          "Tank"
-        ],
-        "specialties": [
-          "Crowd Control"
-        ]
-      },
       "yuzhong": {
         "lanes": [
           "exp"
         ],
         "tier": "C",
-        "score": 0.385746,
+        "score": 0.38870499999999997,
         "roles": [
           "Fighter"
         ],
@@ -1364,13 +1351,54 @@
           "Damage"
         ]
       },
+      "tigreal": {
+        "lanes": [
+          "roam"
+        ],
+        "tier": "C",
+        "score": 0.38755,
+        "roles": [
+          "Tank"
+        ],
+        "specialties": [
+          "Crowd Control"
+        ]
+      },
+      "kaja": {
+        "lanes": [
+          "roam"
+        ],
+        "tier": "C",
+        "score": 0.37714800000000004,
+        "roles": [
+          "Support"
+        ],
+        "specialties": [
+          "Initiator",
+          "Charge"
+        ]
+      },
+      "change": {
+        "lanes": [
+          "mid"
+        ],
+        "tier": "C",
+        "score": 0.375397,
+        "roles": [
+          "Mage"
+        ],
+        "specialties": [
+          "Poke",
+          "Burst"
+        ]
+      },
       "harley": {
         "lanes": [
           "jungle",
           "mid"
         ],
         "tier": "C",
-        "score": 0.376979,
+        "score": 0.37444099999999997,
         "roles": [
           "Assassin",
           "Mage"
@@ -1380,26 +1408,12 @@
           "Poke"
         ]
       },
-      "kaja": {
-        "lanes": [
-          "roam"
-        ],
-        "tier": "C",
-        "score": 0.37508600000000003,
-        "roles": [
-          "Support"
-        ],
-        "specialties": [
-          "Initiator",
-          "Charge"
-        ]
-      },
       "uranus": {
         "lanes": [
           "exp"
         ],
         "tier": "C",
-        "score": 0.371479,
+        "score": 0.373132,
         "roles": [
           "Tank"
         ],
@@ -1412,7 +1426,7 @@
           "jungle"
         ],
         "tier": "C",
-        "score": 0.371192,
+        "score": 0.36861099999999997,
         "roles": [
           "Fighter"
         ],
@@ -1426,7 +1440,7 @@
           "mid"
         ],
         "tier": "C",
-        "score": 0.37053800000000003,
+        "score": 0.367867,
         "roles": [
           "Mage"
         ],
@@ -1435,46 +1449,18 @@
           "Poke"
         ]
       },
-      "change": {
-        "lanes": [
-          "mid"
-        ],
-        "tier": "C",
-        "score": 0.369185,
-        "roles": [
-          "Mage"
-        ],
-        "specialties": [
-          "Poke",
-          "Burst"
-        ]
-      },
       "nana": {
         "lanes": [
           "mid"
         ],
         "tier": "C",
-        "score": 0.368553,
+        "score": 0.367691,
         "roles": [
           "Mage"
         ],
         "specialties": [
           "Poke",
           "Burst"
-        ]
-      },
-      "claude": {
-        "lanes": [
-          "gold"
-        ],
-        "tier": "C",
-        "score": 0.362182,
-        "roles": [
-          "Marksman"
-        ],
-        "specialties": [
-          "Burst",
-          "Chase"
         ]
       },
       "hylos": {
@@ -1482,7 +1468,7 @@
           "roam"
         ],
         "tier": "C",
-        "score": 0.360177,
+        "score": 0.35961000000000004,
         "roles": [
           "Tank"
         ],
@@ -1491,12 +1477,26 @@
           "Initiator"
         ]
       },
+      "claude": {
+        "lanes": [
+          "gold"
+        ],
+        "tier": "C",
+        "score": 0.35801299999999997,
+        "roles": [
+          "Marksman"
+        ],
+        "specialties": [
+          "Burst",
+          "Chase"
+        ]
+      },
       "ruby": {
         "lanes": [
           "exp"
         ],
         "tier": "C",
-        "score": 0.35462,
+        "score": 0.354734,
         "roles": [
           "Fighter"
         ],
@@ -1511,7 +1511,7 @@
           "roam"
         ],
         "tier": "C",
-        "score": 0.34980500000000003,
+        "score": 0.351766,
         "roles": [
           "Assassin"
         ],
@@ -1525,7 +1525,7 @@
           "jungle"
         ],
         "tier": "C",
-        "score": 0.335867,
+        "score": 0.336612,
         "roles": [
           "Assassin"
         ],
@@ -1539,7 +1539,7 @@
           "jungle"
         ],
         "tier": "D",
-        "score": 0.31229,
+        "score": 0.311497,
         "roles": [
           "Fighter",
           "Marksman"
@@ -1554,7 +1554,7 @@
           "roam"
         ],
         "tier": "D",
-        "score": 0.311178,
+        "score": 0.311475,
         "roles": [
           "Tank",
           "Fighter"
@@ -1570,7 +1570,7 @@
           "roam"
         ],
         "tier": "D",
-        "score": 0.29675999999999997,
+        "score": 0.297633,
         "roles": [
           "Support",
           "Mage"
@@ -1580,27 +1580,13 @@
           "Charge"
         ]
       },
-      "zhuxin": {
-        "lanes": [
-          "mid"
-        ],
-        "tier": "D",
-        "score": 0.28665199999999996,
-        "roles": [
-          "Mage"
-        ],
-        "specialties": [
-          "Damage",
-          "Crowd Control"
-        ]
-      },
       "jawhead": {
         "lanes": [
           "exp",
           "roam"
         ],
         "tier": "D",
-        "score": 0.282783,
+        "score": 0.286983,
         "roles": [
           "Fighter"
         ],
@@ -1609,13 +1595,27 @@
           "Burst"
         ]
       },
+      "zhuxin": {
+        "lanes": [
+          "mid"
+        ],
+        "tier": "D",
+        "score": 0.28544200000000003,
+        "roles": [
+          "Mage"
+        ],
+        "specialties": [
+          "Damage",
+          "Crowd Control"
+        ]
+      },
       "martis": {
         "lanes": [
           "jungle",
           "exp"
         ],
         "tier": "D",
-        "score": 0.281791,
+        "score": 0.280887,
         "roles": [
           "Fighter"
         ],
@@ -1630,7 +1630,7 @@
           "roam"
         ],
         "tier": "D",
-        "score": 0.27687,
+        "score": 0.276875,
         "roles": [
           "Fighter"
         ],
@@ -1639,29 +1639,13 @@
           "Control"
         ]
       },
-      "kimmy": {
-        "lanes": [
-          "mid",
-          "gold"
-        ],
-        "tier": "D",
-        "score": 0.271822,
-        "roles": [
-          "Marksman",
-          "Mage"
-        ],
-        "specialties": [
-          "Damage",
-          "Magic Damage"
-        ]
-      },
       "balmond": {
         "lanes": [
           "jungle",
           "exp"
         ],
         "tier": "D",
-        "score": 0.270639,
+        "score": 0.272262,
         "roles": [
           "Fighter"
         ],
@@ -1675,7 +1659,7 @@
           "roam"
         ],
         "tier": "D",
-        "score": 0.270461,
+        "score": 0.270787,
         "roles": [
           "Tank"
         ],
@@ -1684,18 +1668,20 @@
           "Control"
         ]
       },
-      "lapulapu": {
+      "kimmy": {
         "lanes": [
-          "exp"
+          "mid",
+          "gold"
         ],
         "tier": "D",
-        "score": 0.26614,
+        "score": 0.269794,
         "roles": [
-          "Fighter"
+          "Marksman",
+          "Mage"
         ],
         "specialties": [
-          "Chase",
-          "Burst"
+          "Damage",
+          "Magic Damage"
         ]
       },
       "gatotkaca": {
@@ -1704,7 +1690,7 @@
           "exp"
         ],
         "tier": "D",
-        "score": 0.263985,
+        "score": 0.26602499999999996,
         "roles": [
           "Tank",
           "Fighter"
@@ -1714,12 +1700,26 @@
           "Burst"
         ]
       },
+      "lapulapu": {
+        "lanes": [
+          "exp"
+        ],
+        "tier": "D",
+        "score": 0.26388,
+        "roles": [
+          "Fighter"
+        ],
+        "specialties": [
+          "Chase",
+          "Burst"
+        ]
+      },
       "granger": {
         "lanes": [
           "gold"
         ],
         "tier": "D",
-        "score": 0.261125,
+        "score": 0.26116,
         "roles": [
           "Marksman"
         ],
@@ -1733,7 +1733,7 @@
           "exp"
         ],
         "tier": "D",
-        "score": 0.258602,
+        "score": 0.259732,
         "roles": [
           "Fighter",
           "Assassin"
@@ -1748,7 +1748,7 @@
           "exp"
         ],
         "tier": "D",
-        "score": 0.25088900000000003,
+        "score": 0.25033500000000003,
         "roles": [
           "Fighter",
           "Assassin"
@@ -1763,7 +1763,7 @@
           "jungle"
         ],
         "tier": "D",
-        "score": 0.239033,
+        "score": 0.237485,
         "roles": [
           "Assassin"
         ],
@@ -1777,7 +1777,7 @@
           "exp"
         ],
         "tier": "D",
-        "score": 0.23452,
+        "score": 0.234007,
         "roles": [
           "Fighter"
         ],
@@ -1791,7 +1791,7 @@
           "mid"
         ],
         "tier": "D",
-        "score": 0.230333,
+        "score": 0.23087799999999997,
         "roles": [
           "Mage"
         ],
@@ -1805,7 +1805,7 @@
           "mid"
         ],
         "tier": "D",
-        "score": 0.226693,
+        "score": 0.227554,
         "roles": [
           "Mage"
         ],
@@ -1819,7 +1819,7 @@
           "jungle"
         ],
         "tier": "D",
-        "score": 0.210019,
+        "score": 0.210122,
         "roles": [
           "Assassin"
         ],
@@ -1833,7 +1833,7 @@
           "gold"
         ],
         "tier": "D",
-        "score": 0.20882900000000001,
+        "score": 0.208945,
         "roles": [
           "Mage"
         ],
@@ -1848,7 +1848,7 @@
           "roam"
         ],
         "tier": "D",
-        "score": 0.20613,
+        "score": 0.206274,
         "roles": [
           "Tank"
         ],
@@ -1862,7 +1862,7 @@
           "jungle"
         ],
         "tier": "D",
-        "score": 0.201897,
+        "score": 0.20183,
         "roles": [
           "Assassin"
         ],
@@ -1891,7 +1891,7 @@
           "gold"
         ],
         "tier": "D",
-        "score": 0.17700200000000002,
+        "score": 0.176594,
         "roles": [
           "Marksman"
         ],
@@ -1905,7 +1905,7 @@
           "roam"
         ],
         "tier": "D",
-        "score": 0.175019,
+        "score": 0.175014,
         "roles": [
           "Support",
           "Tank"
@@ -1920,7 +1920,7 @@
           "mid"
         ],
         "tier": "D",
-        "score": 0.148416,
+        "score": 0.148312,
         "roles": [
           "Mage"
         ],
