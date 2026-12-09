@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-08T15:59:26.077Z",
+  "generatedAt": "2026-12-09T18:29:54.752Z",
   "currentPatch": "2.2.23",
   "files": {
     "drafts.json": {
-      "sha256": "f7ec6d126f62cd09ed5c9e3208bad9e2bbff1035097816552e337212274068a4",
-      "bytes": 3403700
+      "sha256": "c2793677a9deacb710da9ec3bb4ee4fea9698e3f65c74df7fdbd89aceb8adc60",
+      "bytes": 3418987
     },
     "patches.json": {
-      "sha256": "16ef7fcb34345cac7fa0dcefb9c30f60b7c0e6bcd801f96f1967499535a36cff",
+      "sha256": "6083863d38fcfe95ed1ed3ddf9dd57550a1c1860ce167f9fc430a3a1a73a429d",
       "bytes": 794
     },
     "teams.json": {
-      "sha256": "917650b056d2d59099cda1acb804938febf0837adfd8dde8fae2046f50770485",
-      "bytes": 20129
+      "sha256": "f615d0842f59e448e31ee04e3224e903055097188eb34f5007716a22590aacdb",
+      "bytes": 20438
     },
     "patch-meta.json": {
-      "sha256": "8af8540dc720aa0aa730eb4e2c02002a1aacfd9e22f71f85acd5e12b7afd0bc1",
-      "bytes": 34544
+      "sha256": "dcdfbe81e35104871f1ed3379acd7324dd285183f5d4d1b0f2d3d0c6e6e17b92",
+      "bytes": 34626
     },
     "hero-catalog.json": {
       "sha256": "0c8ef3d0c3ae422eb8ef8180c219bad5c8680fd3d53f6907c2f16e69c778fa3a",
@@ -24,9 +24,9 @@
     }
   },
   "counts": {
-    "games": 2393,
+    "games": 2402,
     "tournaments": 24,
-    "teams": 199,
+    "teams": 202,
     "patches": 11
   }
 }
