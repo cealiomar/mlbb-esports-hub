@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-16T15:40:17.996Z",
+  "generatedAt": "2026-12-17T11:17:45.407Z",
   "currentPatch": "2.2.38",
   "files": {
     "drafts.json": {
-      "sha256": "0c4cf5ef8c38cdc1dc24913e4575a34ea0af685ac2631edf39a245e99aecf52d",
-      "bytes": 3479391
+      "sha256": "647c981d7275784926b692da2b8f185dfe4a6a0c2c925e9e9e55253ff838d45f",
+      "bytes": 3489707
     },
     "patches.json": {
-      "sha256": "08e69b93d10754c867624e68a35cdfc4465781b1626bf40fcb4f8e4418c189d5",
+      "sha256": "9f789887826c99e8cb672ab7d5d581ec29c38e3bbdbfe373b89fdd1711e8a409",
       "bytes": 863
     },
     "teams.json": {
-      "sha256": "37c8085e87635ced354fc7cc1ce75e7fa71e5d3f2885165b8ff07f8615148460",
+      "sha256": "de0822331b779daa49305a66616cdc13728a42fa3c20572c7b288cc44cbcf6b3",
       "bytes": 20783
     },
     "patch-meta.json": {
@@ -24,8 +24,8 @@
     }
   },
   "counts": {
-    "games": 2443,
-    "tournaments": 24,
+    "games": 2449,
+    "tournaments": 25,
     "teams": 205,
     "patches": 12
   }
